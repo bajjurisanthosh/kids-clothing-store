@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KidsFashion (Demo)</title>
+  <style>
+    :root{--muted:#6b7280}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f5f6f8;color:#1f2937}
+    a{color:inherit}
+    header{background:#fff;border-bottom:1px solid #e5e7eb;padding:14px 18px}
+    .brand{font-weight:900;font-size:18px;letter-spacing:.2px}
+    .brand .pill{display:inline-block;margin-left:10px;background:linear-gradient(135deg,#0b4f6c,#e67e22);color:#fff;font-size:12px;font-weight:900;border-radius:999px;padding:4px 8px}
+    .wrap{max-width:1180px;margin:18px auto;padding:0 18px}
+    .wrap .intro{margin:0 0 14px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (max-width:560px){.grid{grid-template-columns:1fr}}
+    .card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;overflow:hidden}
+    .card img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#e5e7eb;display:block}
+    .card h3{margin:10px 12px 0;font-size:14px;font-weight:900}
+    .card .meta{margin:6px 12px 0;color:var(--muted);font-size:12px}
+    .price{margin:10px 12px 12px;display:flex;gap:8px;font-weight:900}
+    .price .was{text-decoration:line-through;color:var(--muted);font-weight:500}
+    .foot{margin-top:16px;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">KidsFashion <span class="pill">DEMO</span></div>
+  </header>
+
+  <main class="wrap">
+    <p class="intro">Thumbnails + sample price tags (placeholders). Replace images/prices later.</p>
+    <div class="grid">
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-1/480/600" alt="Sunshine Lehenga Set" />
+        <h3>Sunshine Lehenga Set</h3>
+        <p class="meta">Girls · Ethnic</p>
+        <div class="price"><span class="cur">$44</span><span class="was">$62</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-2/480/600" alt="Royal Sherwani Suit" />
+        <h3>Royal Sherwani Suit</h3>
+        <p class="meta">Boys · Ethnic</p>
+        <div class="price"><span class="cur">$55</span><span class="was">$79</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-3/480/600" alt="Lilac Party Frock" />
+        <h3>Lilac Party Frock</h3>
+        <p class="meta">Girls · Casual</p>
+        <div class="price"><span class="cur">$38</span><span class="was">$52</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-4/480/600" alt="Denim Dungaree Set" />
+        <h3>Denim Dungaree Set</h3>
+        <p class="meta">Boys · Casual</p>
+        <div class="price"><span class="cur">$29</span><span class="was">$39</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-5/480/600" alt="Floral Kurti & Leggings" />
+        <h3>Floral Kurti & Leggings</h3>
+        <p class="meta">Girls · Ethnic</p>
+        <div class="price"><span class="cur">$32</span><span class="was">$48</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-6/480/600" alt="Velvet Nehru Jacket Set" />
+        <h3>Velvet Nehru Jacket Set</h3>
+        <p class="meta">Boys · Ethnic</p>
+        <div class="price"><span class="cur">$49</span><span class="was">$69</span></div>
+      </article>
+ <article class="card">
+        <img src="https://picsum.photos/seed/kids-7/480/600" alt="Ruffle Sleeves Dress" />
+        <h3>Ruffle Sleeves Dress</h3>
+        <p class="meta">Girls · Casual</p>
+        <div class="price"><span class="cur">$26</span><span class="was">$35</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-8/480/600" alt="Printed T-Shirt & Shorts" />
+        <h3>Printed T-Shirt & Shorts</h3>
+        <p class="meta">Boys · Casual</p>
+        <div class="price"><span class="cur">$19</span><span class="was">$27</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-9/480/600" alt="Sparkle Hair Accessories" />
+        <h3>Sparkle Hair Accessories Pack</h3>
+        <p class="meta">Girls · Accessories</p>
+        <div class="price"><span class="cur">$12</span><span class="was">$16</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-10/480/600" alt="Bow Tie Suspenders" />
+        <h3>Bow Tie Suspenders Set</h3>
+        <p class="meta">Boys · Accessories</p>
+        <div class="price"><span class="cur">$14</span><span class="was">$22</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-11/480/600" alt="Festive Gown" />
+        <h3>Festive Gown with Dupatta</h3>
+        <p class="meta">Girls · Ethnic</p>
+        <div class="price"><span class="cur">$57</span><span class="was">$92</span></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/kids-12/480/600" alt="Classic Blazer" />
+        <h3>Classic Blazer & Pants</h3>
+        <p class="meta">Boys · Casual</p>
+        <div class="price"><span class="cur">$61</span><span class="was">$99</span></div>
+      </article>
+    </div>
+    <p class="foot">Public demo: update images/prices with your catalog. Sample URL path: <code>/kidsfashion.html</code></p>
+  </main>
+</body>
+</html>
